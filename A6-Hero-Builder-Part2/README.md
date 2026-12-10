@@ -35,3 +35,7 @@ Run the program and enter the requested hero information or load a previously sa
 ## AI Assistance
 
 I used ChatGPT to help draft this README, discussion response, and resume bullet.
+
+## Screenshot
+
+![Hero Builder Part 2 Running](A6%20screenshot.png)

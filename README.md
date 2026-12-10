@@ -1,15 +1,31 @@
-# ITSS 3311 Career Portfolio
+# ITSS 3311 - Python Programming Portfolio
 
-Three Python programming projects from Introduction to Programming.
+Name: Abdulhaadi Siddiqui  
+University: University of Texas at Dallas  
+Course: ITSS 3311 - Introduction to Programming
 
-- [Student Grade Book Lookup](A4-Grade-Book/README.md) — Dictionaries, lists, loops, membership checks, integer conversion, aggregate statistics and sorting.
-- [Hero Builder Toolkit](A5-Hero-Builder/README.md) — Functions, default parameters, return values, randomization, conditionals and menu loops.
-- [Hero Builder Part 2](A6-Hero-Builder-Part2/README.md) — Regular expressions, fullmatch(), validation loops, file reading and writing, and FileNotFoundError handling.
+## About
 
-Each project includes its original Python code, setup instructions, a résumé bullet and a Career Map discussion response.
+This portfolio showcases three Python projects I completed throughout the semester. These projects demonstrate my understanding of data management, reusable functions, input validation, file handling, and problem solving. They also show how programming concepts can be applied to real world business situations.
+
+## Projects and Resume Bullets
+
+### [A4 - Student Grade Book Lookup](A4-Grade-Book/)
+
+- Developed a Python gradebook program using dictionaries, lists, and functions to manage student records, calculate grade statistics, and organize data.
+
+### [A5 - Hero Builder Toolkit](A5-Hero-Builder/)
+
+- Developed an interactive Python role playing game toolkit using reusable functions, default parameters, random damage calculations, and experience based leveling.
+
+### [A6 - Hero Builder Part 2](A6-Hero-Builder-Part2/)
+
+- Enhanced a Python application by implementing regular expressions, input validation, file reading and writing, and exception handling to manage and store user information.
 
 ## Final Project
+
 To be added after submitting the Final Project.
 
-## Attribution
-ChatGPT assisted with drafting portfolio documentation. Review and disclose any additional assistance according to course policy.
+## AI Assistance
+
+I used ChatGPT to help organize my GitHub portfolio, explain the career connections of my assignments, draft README descriptions and discussion responses, and improve my resume bullets.

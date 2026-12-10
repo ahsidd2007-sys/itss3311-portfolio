@@ -1,27 +1,37 @@
 # Hero Builder Part 2
 
-## Project overview
-An extension of the RPG toolkit that validates hero names, IDs and guild emails using regular expressions and saves or loads a hero using a local text file. It handles a missing save file and retains the original toolkit menu. The save file is written during initial hero creation.
+## Project Description
 
-## Skills demonstrated
-Regular expressions, fullmatch(), validation loops, file reading and writing, and FileNotFoundError handling.
+Expanded my original Hero Builder program by adding input validation and the ability to save and load hero information. The program checks whether the hero's name, ID, and email are in the correct format. If the information is invalid, the user is asked to enter it again. The program also saves hero information to a text file so it can be loaded the next time the program runs.
 
-## How to run
-Requires Python 3. No third-party packages are needed. Open a terminal in this project folder and run:
+## Skills Used
+
+I used regular expressions to validate the user's name, ID, and email. I used while loops to continue asking for information until the user entered valid information. I also used file reading and writing to save and load hero information and exception handling to handle missing save files.
+
+## Real World Connection
+
+Businesses use input validation to make sure information is entered correctly before it is stored. An example of this is websites checking whether a user's email is in the correct format before creating an account. Businesses also save customer information so it can be accessed again without having to enter the same information multiple times.
+
+## Discussion Question
+
+What is an ETL pipeline and how is it different from an ELT pipeline?
+
+ETL stands for Extract, Transform, and Load. It collects data, processes it, and then stores it. ELT is different because it stores the data before processing it. My Hero Builder program uses a similar process to ETL because it collects information from the user and validates it before saving it to a file.
+
+## Resume Bullet
+
+Enhanced a Python application by implementing regular expressions, input validation, file reading and writing, and exception handling to manage and store user information.
+
+## How to Run
+
+Requires Python 3. Download the Python file and open it in a Python editor such as VS Code. You can also run the following command from the project folder:
 
 ```bash
 python hero_builder_part2.py
 ```
 
-Enter a name such as Alex, an ID such as ABC123, and a fictional email such as alex@example.com. Choose a role. The program creates hero_save.txt in the working directory. Run again to load the saved hero.
+Run the program and enter the requested hero information or load a previously saved hero. Use sample information rather than personal details.
 
-## Résumé bullet
-Enhanced a Python RPG application by implementing regular expression validation, file-based data persistence, and missing-file exception handling.
+## AI Assistance
 
-## Career Map discussion
-**What is an ETL pipeline and how is it different from an ELT pipeline?**
-
-ETL stands for Extract, Transform, and Load. It involves collecting data, cleaning or transforming it, and then storing it in a destination. ELT loads the data before transforming it. My Hero Builder assignment follows a similar pattern to ETL because it validates information such as names, IDs, and emails before saving them to a file.
-
-## Attribution
-Course assignment for ITSS 3311. ChatGPT assisted with drafting this README, résumé bullet, and discussion response. Original code was preserved for this portfolio; any earlier assistance or outside code should be disclosed according to course rules.
+I used ChatGPT to help draft this README, discussion response, and resume bullet.

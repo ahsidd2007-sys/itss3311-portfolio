@@ -1,27 +1,37 @@
 # Hero Builder Toolkit
 
-## Project overview
-A menu-driven RPG toolkit that creates hero descriptions, rolls randomized weapon damage with an optional bonus, and calculates whether a player has earned enough XP to level up.
+## Project Description
 
-## Skills demonstrated
-Functions, default parameters, return values, randomization, conditionals and menu loops.
+Programmed a role playing game toolkit that allows the user to create a hero, choose a role, roll for weapon damage, and level up using experience points. The user has the option to use default values or enter their own values. The menu continues to appear until the user chooses to quit the program.
 
-## How to run
-Requires Python 3. No third-party packages are needed. Open a terminal in this project folder and run:
+## Skills Used
+
+I used functions, parameters, default parameters, and return values to organize my program. I also used the random module to generate damage amounts and conditionals to determine whether the hero had enough experience points to level up. I used a while loop to allow the user to continue using the program.
+
+## Real World Connection
+
+Businesses use reusable functions to perform tasks without having to write the same code multiple times. An example of this is airline rewards programs that allow customers to reach higher reward levels after earning enough points. This is similar to how my program levels up a hero after gaining enough experience points.
+
+## Discussion Question
+
+Why do well designed functions return values instead of printing them?
+
+Returning values allows other parts of the program to use the results of a function. In my Hero Builder program, the level up function returns the hero's level so the program can determine whether the hero leveled up. This makes functions easier to reuse throughout a program.
+
+## Resume Bullet
+
+Developed an interactive Python role playing game toolkit using reusable functions, default parameters, random damage calculations, and experience based leveling.
+
+## How to Run
+
+Requires Python 3. Download the Python file and open it in a Python editor such as VS Code. You can also run the following command from the project folder:
 
 ```bash
 python hero_builder.py
 ```
 
-Choose options 1, 2 or 3 to create a hero, roll damage or level up. Enter Q to quit. Use integers for numeric prompts.
+Run the program and select an option from the menu.
 
-## Résumé bullet
-Built an interactive Python RPG toolkit with reusable functions, default parameters, randomized damage calculations, and experience-based leveling logic.
+## AI Assistance
 
-## Career Map discussion
-**Why do well-designed functions return values instead of printing them?**
-
-Returning values makes functions more reusable because other parts of the program can use the results. In my Hero Builder assignment, the `level_up()` function returns the player’s level so the program can determine whether the player leveled up. If the function only printed the result, it would be harder to use that information elsewhere in the program.
-
-## Attribution
-Course assignment for ITSS 3311. ChatGPT assisted with drafting this README, résumé bullet, and discussion response. Original code was preserved for this portfolio; any earlier assistance or outside code should be disclosed according to course rules.
+I used ChatGPT to help draft this README, discussion response, and resume bullet.

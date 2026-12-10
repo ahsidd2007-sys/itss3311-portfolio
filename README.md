@@ -29,3 +29,7 @@ To be added after submitting the Final Project.
 ## AI Assistance
 
 I used ChatGPT to help organize my GitHub portfolio, explain the career connections of my assignments, draft README descriptions and discussion responses, and improve my resume bullets.
+
+## Career Map Reflection
+
+The Student Grade Book Lookup card surprised me the most because I did not realize that the same programming concepts I used in my gradebook could be used by hospitals and businesses to manage customer and patient records.

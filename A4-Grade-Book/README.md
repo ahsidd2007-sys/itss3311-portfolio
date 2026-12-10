@@ -35,3 +35,7 @@ Run the program and enter George to look up an existing student, or enter a new 
 ## AI Assistance
 
 I used ChatGPT to help draft this README, discussion response, and resume bullet.
+
+## Screenshot
+
+![Gradebook Program Running](A4%20screenshot.png)

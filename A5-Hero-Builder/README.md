@@ -35,3 +35,7 @@ Run the program and select an option from the menu.
 ## AI Assistance
 
 I used ChatGPT to help draft this README, discussion response, and resume bullet.
+
+## Screenshot
+
+![Hero Builder Program Running](A5%20screenshot.png)

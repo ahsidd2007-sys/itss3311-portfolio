@@ -28,7 +28,7 @@ A state machine is a system that moves between different states based on user ac
 
 ## Screenshot
 
-A screenshot of the game running will be added here.
+![Final Project Running](final-project-screenshot.png)
 
 ## AI Assistance and Attribution
 

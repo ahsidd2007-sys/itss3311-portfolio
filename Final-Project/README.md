@@ -24,7 +24,7 @@ A state machine is a system that moves between different states based on user ac
 
 ## Resume Bullet
 
-Developed a Python text adventure game using dictionaries, functions, and input validation to support branching story paths, three NBA team endings, and replay and restart options.
+- Developed a Python text NBA Career adventure game using dictionaries, functions, and input validation to support branching story paths, three NBA team endings, and replay and restart options.
 
 ## Screenshot
 

@@ -22,13 +22,13 @@ This portfolio showcases three Python projects I completed throughout the semest
 
 - Enhanced a Python application by implementing regular expressions, input validation, file reading and writing, and exception handling to manage and store user information.
 
-## Final Project
+### Final Project - NBA Career Journey
 
-To be added after submitting the Final Project.
+- Developed a Python text NBA Career adventure game using dictionaries, functions, and input validation to support branching story paths, three NBA team endings, and replay and restart options.
 
 ## AI Assistance
 
-I used ChatGPT to help organize my GitHub portfolio, explain the career connections of my assignments, draft README descriptions and discussion responses, and improve my resume bullets.
+I used ChatGPT to help organize my GitHub portfolio, and improve my resume bullets.
 
 ## Career Map Reflection
 

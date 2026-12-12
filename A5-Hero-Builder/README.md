@@ -34,7 +34,7 @@ Run the program and select an option from the menu.
 
 ## AI Assistance
 
-I used ChatGPT to help draft this README, discussion response, and resume bullet.
+I used ChatGPT to help polish this README, discussion response, and resume bullet.
 
 ## Screenshot
 
